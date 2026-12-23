@@ -1,6 +1,8 @@
 # Changelog
 
-## 2.3.0
+## 1.0
+First version for the Windhawk collection. The numbering starts again here: 1.0 is newer than 2.2.0.
+
 - New setting *Download dropped links*, to stop the shelf from downloading links and web images.
 - Tasks, the shelf, the clipboard history and quick settings are now separate for each Windows account.
 - A saved clipboard history is encrypted for your account.
@@ -13,7 +15,7 @@ After updating from 2.2.0, tasks, shelf entries and quick settings start empty. 
 before are still in `%LOCALAPPDATA%\HazNotch\Shelf`; that folder is no longer used and can be deleted.
 
 ## 2.2.0
-First public release.
+First public release, on GitHub only.
 
 - English and Indonesian interface.
 - Prayer times are optional, can use the time zone of the PC (daylight saving time included), and handle
