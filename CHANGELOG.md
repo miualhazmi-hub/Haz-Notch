@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.3.0
+- New setting *Download dropped links*, to stop the shelf from downloading links and web images.
+- Tasks, the shelf, the clipboard history and quick settings are now separate for each Windows account.
+- A saved clipboard history is encrypted for your account.
+- The shelf keeps its copies in Windhawk's storage, so they are removed together with the mod.
+- Dragging a file out of the shelf now always copies it. Before, it could move the original.
+- Web pages dropped on the shelf are saved as `.html`.
+- The notch closes faster when it is updated or turned off.
+
+After updating from 2.2.0, tasks, shelf entries and quick settings start empty. Files that the shelf saved
+before are still in `%LOCALAPPDATA%\HazNotch\Shelf`; that folder is no longer used and can be deleted.
+
 ## 2.2.0
 First public release.
 
