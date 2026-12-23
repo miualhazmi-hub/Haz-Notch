@@ -10,6 +10,7 @@ First version for the Windhawk collection. The numbering starts again here: 1.0 
 - Dragging a file out of the shelf now always copies it. Before, it could move the original.
 - Web pages dropped on the shelf are saved as `.html`.
 - The notch closes faster when it is updated or turned off.
+- Alt+F4 no longer closes the notch while you type a task.
 
 After updating from 2.2.0, tasks, shelf entries and quick settings start empty. Files that the shelf saved
 before are still in `%LOCALAPPDATA%\HazNotch\Shelf`; that folder is no longer used and can be deleted.
